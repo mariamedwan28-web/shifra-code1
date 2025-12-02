@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shifra Code — Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <a href="index.html"><img src="imag/logo.png" alt="Shifra Code" class="logo"></a>
+      <span class="brand-text">Shifra Code</span>
+    </div>
+    <button class="nav-toggle" id="navToggle5" aria-label="Toggle menu">☰</button>
+    <nav class="nav" id="nav5">
+      <a href="index.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html" class="active">Contact</a>
+      <a href="booking.html" class="btn">Book Now</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="container section">
+    <h2>Contact Us</h2>
+
+    <form id="contactForm" class="form-box">
+      <input type="text" id="cname" placeholder="Your name" required>
+      <input type="email" id="cemail" placeholder="Email address" required>
+      <textarea id="cmessage" rows="5" placeholder="Message" required></textarea>
+      <button class="btn" type="submit">Send Message</button>
+    </form>
+
+    <p id="contactSuccess" class="success" style="display:none">✔ Message sent (demo).</p>
+
+    <div style="margin-top:18px;color:#9aa7b2">
+      <strong>Social</strong> — 
+      <a href="https://www.facebook.com/share/17QEAZE1pN/?mibextid=wwXIfr" target="_blank">Facebook</a> ·
+      <a href="https://www.instagram.com/code_.center?igsh=OWF3bDY1b3loNG5q" target="_blank">Instagram</a> ·
+      <a href="mailto:shifra.center@gmail.com">shifra.center@gmail.com</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>© <span id="year5"></span> Shifra Code</div>
+  </div>
+</footer>
+
+<script src="nd.js"></script>
+</body>
+</html>

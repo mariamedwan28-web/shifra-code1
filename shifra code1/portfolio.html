@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shifra Code — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <a href="index.html"><img src="imag/logo.png" alt="Shifra Code" class="logo"></a>
+      <span class="brand-text">Shifra Code</span>
+    </div>
+    <button class="nav-toggle" id="navToggle4" aria-label="Toggle menu">☰</button>
+    <nav class="nav" id="nav4">
+      <a href="index.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="portfolio.html" class="active">Portfolio</a>
+      <a href="contact.html">Contact</a>
+      <a href="booking.html" class="btn">Book Now</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="container section">
+    <h2>Our Portfolio</h2>
+    <p class="lead">Examples of projects and student work.</p>
+
+    <div class="grid gallery">
+      <img src="imag/work1.jpeg" alt="Work 1" class="gallery-img">
+      <img src="imag/work2.jpeg" alt="Work 2" class="gallery-img">
+      <img src="imag/work4.jpeg" alt="Work 3" class="gallery-img">
+      <!-- repeat if you want a fuller grid -->
+      <img src="imag/work4.jpeg" alt="Work 4" class="gallery-img">
+      <img src="imag/work2.jpeg" alt="Work 5" class="gallery-img">
+      <img src="imag/work1.jpeg" alt="Work 6" class="gallery-img">
+    </div>
+  </section>
+</main>
+
+<!-- Image Modal -->
+<div id="imgModal" class="modal" aria-hidden="true">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeImageModal()">✕</button>
+    <img id="modalImage" src="" alt="" style="width:100%; border-radius:8px;">
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>© <span id="year4"></span> Shifra Code</div>
+    <div class="socials">
+      <a href="https://www.facebook.com/share/17QEAZE1pN/?mibextid=wwXIfr" target="_blank">Facebook</a> ·
+      <a href="https://www.instagram.com/code_.center?igsh=OWF3bDY1b3loNG5q" target="_blank">Instagram</a> ·
+      <a href="mailto:shifra.center@gmail.com">Email</a>
+    </div>
+  </div>
+</footer>
+
+<script src="nd.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shifra Code — Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <a href="index.html"><img src="imag/logo.png" alt="Shifra Code" class="logo"></a>
+      <span class="brand-text">Shifra Code</span>
+    </div>
+    <button class="nav-toggle" id="navToggle3" aria-label="Toggle menu">☰</button>
+    <nav class="nav" id="nav3">
+      <a href="index.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html">Contact</a>
+      <a href="booking.html" class="btn active">Booking</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="container section">
+    <h2>Book a Course</h2>
+
+    <form id="bookingForm" class="form-box">
+      <input type="text" id="name" placeholder="Full name" required>
+      <input type="tel" id="phone" placeholder="Phone number" required>
+      <input type="email" id="email" placeholder="Email address" required>
+
+      <select id="course" required>
+        <option value="">Choose a course</option>
+        <option value="Front-End Development">Front-End Development</option>
+        <option value="UI/UX Design">UI/UX Design</option>
+        <option value="Programming Basics">Programming Basics</option>
+      </select>
+
+      <button class="btn" type="submit">Submit Booking</button>
+    </form>
+
+    <p id="successMsg" class="success" style="display:none">✔ Booking saved locally.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>© <span id="year3"></span> Shifra Code</div>
+    <div class="socials">
+      <a href="https://www.facebook.com/share/17QEAZE1pN/?mibextid=wwXIfr" target="_blank">Facebook</a> ·
+      <a href="https://www.instagram.com/code_.center?igsh=OWF3bDY1b3loNG5q" target="_blank">Instagram</a> ·
+      <a href="mailto:shifra.center@gmail.com">Email</a>
+    </div>
+  </div>
+</footer>
+
+<script src="nd.js"></script>
+</body>
+</html>
+
